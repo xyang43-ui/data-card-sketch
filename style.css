@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #050505;
+    color: #00ff00; /* Retro matrix/terminal green */
+    font-family: 'Courier New', Courier, monospace;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#canvas-container {
+    box-shadow: 0 0 40px rgba(0, 255, 0, 0.1);
+    border: 2px solid #333;
+}
+
+#ui-overlay {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(0, 0, 0, 0.85);
+    padding: 15px;
+    border: 1px solid #00ff00;
+    pointer-events: none;
+    max-width: 350px;
+}
+
+h1 {
+    font-size: 1.2rem;
+    margin: 0 0 10px 0;
+    letter-spacing: 2px;
+}
+
+p {
+    font-size: 0.8rem;
+    margin: 5px 0;
+    line-height: 1.4;
+    opacity: 0.9;
+}
+
+.hint {
+    margin-top: 15px;
+    font-size: 0.7rem;
+    color: #00ff00;
+    text-transform: uppercase;
+    font-weight: bold;
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
